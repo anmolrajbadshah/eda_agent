@@ -1,0 +1,12 @@
+pandas
+numpy
+scipy
+matplotlib
+seaborn
+jinja2
+weasyprint
+typer
+requests
+
+langchain==0.0.353
+langchain-community==0.0.20

@@ -1,0 +1,17 @@
+<h1>EDA REPORT</h1>
+
+<h2>Basic EDA</h2>
+<pre>{{ basic }}</pre>
+
+<h2>Advanced EDA</h2>
+<pre>{{ advanced }}</pre>
+
+<h2>EDA Plots</h2>
+{% for plot in plots %}
+    <div style="margin-bottom: 20px;">
+        <img src="../{{ plot }}" style="width: 600px;">
+    </div>
+{% endfor %}
+
+<h2>AI Insights</h2>
+<pre>{{ llm_text }}</pre>
